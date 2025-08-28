@@ -1,0 +1,15 @@
+.side-nav {
+  width: 250px;
+  color: white;
+  position: fixed;
+  height: 100%;
+  flex: 1;
+}
+
+.main-box {
+  margin-left: 250px;
+  padding: 20px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  flex: 3;
+}
